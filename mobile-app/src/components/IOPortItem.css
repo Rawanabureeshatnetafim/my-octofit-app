@@ -1,0 +1,68 @@
+.io-port-item {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  background-color: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  transition: background-color 0.2s;
+}
+
+.io-port-item:hover {
+  background-color: #f9f9f9;
+}
+
+.port-label {
+  font-weight: 600;
+  font-size: 16px;
+  color: #333;
+  min-width: 60px;
+}
+
+.port-content {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.io-assigned {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.io-name {
+  font-size: 16px;
+  color: #555;
+}
+
+.assign-button {
+  background: none;
+  border: none;
+  color: #007bff;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.assign-button:hover {
+  background-color: #e7f3ff;
+}
+
+@media (max-width: 600px) {
+  .io-port-item {
+    padding: 12px;
+  }
+
+  .port-label {
+    font-size: 14px;
+    min-width: 50px;
+  }
+
+  .io-name,
+  .assign-button {
+    font-size: 14px;
+  }
+}
